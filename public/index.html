@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-7">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion de usuarios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Gestion de usuarios</h1>
+
+    <h2>Añadir / Editar usuarios</h2>
+    <form id="user-form">
+        <input type="hidden" id="user-id" name="id">
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="text" id="usuario" placeholder="Nombre de usuarios" required>
+        <input type="email" id="email" placeholder="Email" rqquired>
+        <buton type= "submit">Guardar usuarios</buton>
+   </form>
+
+<h2>Lista de Usuarios</h2>
+    <table id="user-table">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Usuario</th>
+                <th>Email</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="user-list">
+
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
